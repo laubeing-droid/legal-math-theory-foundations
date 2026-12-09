@@ -2,7 +2,7 @@
 
 > **LEGAL·MATH 统一法律数学体系——理论层。** 下游：[legal-math-modeling](https://github.com/laubeing-droid/legal-math-modeling)（证明层：ULM01–16 与 JurisLean 形式化证明，Lean 4 机器验证，CI 可复核）· [juris-calculus](https://github.com/laubeing-droid/juris-calculus)（内核层：jc 5.0.2 可安装推理内核，CLI/Python/MCP，审计包逐字节回放）。
 
-先把法律讲清楚，再讨论哪些内容能够形式化，以及数学如何约束实现。本仓保存法理学与中国法律运行理论、研究路线、三部《实务错法地图》与工程规格；具体数学定义、推导与证明在 modeling 仓，可执行推理内核在 juris-calculus 仓。
+先把法律讲清楚，再讨论哪些内容能够形式化，以及数学如何约束实现。跨法域体系统一（中 649 / 美 940 / 港 208 条同构对账）完成后，当前自法理学与软件工程两个方向反向收敛数学。本仓保存法理学与中国法律运行理论、研究路线、三部《实务错法地图》与工程规格；具体数学定义、推导与证明在 modeling 仓，可执行推理内核在 juris-calculus 仓。
 
 ## 导航
 
