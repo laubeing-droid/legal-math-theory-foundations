@@ -1,0 +1,134 @@
+{
+  "schema_version": "real-case-input-v1",
+  "case_id": "SHGNZC1678094235",
+  "title": "上海仲裁委员会就申请人对被申请人建设工程纠纷仲裁案（背靠背条款与三方付款耦合）",
+  "domain": "CN_CONSTRUCTION_SUBCONTRACT",
+  "anonymized": true,
+  "provenance": {
+    "source_repo": "laubeing-droid/legal-cn-core-codices",
+    "source_commit": "abc6c1c50be5445b06214e894ec4a564225f552d",
+    "source_sha256": "a8fe4611ad90954b0ef62fddd7d1437331e5414d1e7175aff9deb0c0109a186b",
+    "source_relative_path": "04_仲裁系统/01_司法部案例库仲裁案例/国内仲裁案例/【SHGNZC1678094235】上海仲裁委员会就申请人对被申请人建设工程纠纷仲裁案_20230508_仲裁案例_司法行政案例 [ima-markdown-32e7-7a6410e7].md"
+  },
+  "jurisdiction_plugin": {
+    "jurisdiction": "CN",
+    "forum": "SHAC",
+    "applicable_statutes": [
+      {
+        "norm_id": "CN_CONTRACT_LAW_1999_ART125",
+        "title": "中华人民共和国合同法第一百二十五条（合同解释）",
+        "effective_from": "1999-10-01",
+        "effective_to": "2020-12-31",
+        "version": "v1",
+        "source_ref": "SHGNZC1678094235:L51"
+      },
+      {
+        "norm_id": "SHAC_ARB_RULE_ART53",
+        "title": "上海仲裁委员会仲裁规则第五十三条（费用分担裁量）",
+        "effective_from": "2018-01-01",
+        "effective_to": "9999-12-31",
+        "version": "v1",
+        "open_concept": true,
+        "source_ref": "SHGNZC1678094235:L45"
+      },
+      {
+        "norm_id": "OPEN_PRINCIPLE_FAIRNESS",
+        "title": "公平合理原则（背靠背抗辩个案审查开放标准）",
+        "effective_from": "1999-10-01",
+        "effective_to": "9999-12-31",
+        "version": "v1",
+        "open_concept": true,
+        "source_ref": "SHGNZC1678094235:L73"
+      }
+    ]
+  },
+  "parties": [
+    {"id": "A", "role": "EPC_LEAD_AND_SUBCONTRACT_EMPLOYER_RESPONDENT", "source_ref": "SHGNZC1678094235:L17,L21"},
+    {"id": "B", "role": "EPC_CONSORTIUM_PARTNER", "source_ref": "SHGNZC1678094235:L17"},
+    {"id": "C", "role": "PROJECT_OWNER_BRT", "source_ref": "SHGNZC1678094235:L17"},
+    {"id": "D", "role": "SUBCONTRACTOR_CLAIMANT", "source_ref": "SHGNZC1678094235:L21"}
+  ],
+  "clocks_and_events": [
+    {"event_id": "E01_EPC_SIGN", "date": "2015-10-10", "kind": "CONTRACT_SIGNED", "actors": ["A", "B", "C"], "amount_cny": "1073023575", "version": "v1", "status": "CONFIRMED", "source_ref": "SHGNZC1678094235:L17-L19"},
+    {"event_id": "E02_SUB_SIGN", "date": "2016-05-25", "kind": "CONTRACT_SIGNED", "actors": ["A", "D"], "amount_cny": "15972400", "version": "v1", "status": "CONFIRMED", "source_ref": "SHGNZC1678094235:L21"},
+    {"event_id": "E03_SUB_SUPP", "date": "2016-10-14", "kind": "SUPPLEMENT_SIGNED", "actors": ["A", "D"], "amount_cny": "2450880", "version": "v1", "status": "CONFIRMED", "source_ref": "SHGNZC1678094235:L25"},
+    {"event_id": "E04_PRIOR_ARB_WITHDRAWN", "date": "2018-11-01", "kind": "PROCEDURAL_FILED_AND_WITHDRAWN", "actors": ["D"], "amount_cny": "64095", "version": "v1", "status": "CONFIRMED", "source_ref": "SHGNZC1678094235:L31"},
+    {"event_id": "E05_OWNER_C_PAID_SNAPSHOT", "date": "2018-11-23", "kind": "PAYMENT_CUMULATIVE", "actors": ["C", "A"], "amount_cny": "537082551", "version": "v1", "status": "CONFIRMED", "source_ref": "SHGNZC1678094235:L29"},
+    {"event_id": "E06_SUB_SETTLEMENT_DOC", "date": "2018-12-01", "kind": "SETTLEMENT_STATEMENT", "actors": ["A", "D"], "amount_cny": "18980000", "version": "v1", "status": "CONFIRMED", "source_ref": "SHGNZC1678094235:L27,L59"},
+    {"event_id": "E07_CUR_ARB_FILED", "date": "2018-12-20", "kind": "PROCEDURAL_FILED", "actors": ["D"], "version": "v1", "status": "CONFIRMED", "source_ref": "SHGNZC1678094235:L31"}
+  ],
+  "procedural_state": {
+    "prior_proceeding": {"filed_date": "2018-11-01", "outcome": "WITHDRAWN_BY_CLAIMANT", "fees_cny": {"arb": "46095", "preservation": "5000", "guarantee": "13000"}, "source_ref": "SHGNZC1678094235:L31"},
+    "current_proceeding": {"filed_date": "2018-12-20", "adversarial": true, "respondent_appeared": true, "fees_cny": {"lawyer": "60000", "arb": "86683", "preservation": "5000", "guarantee": "7600"}, "source_ref": "SHGNZC1678094235:L31,L37"},
+    "source_text_anomaly": "Line 39 literally reads 'D 认为 A 已经按合同约定...' (clear typographical slip for 'A 认为' concluding Respondent A's defense); preserved without silent editing."
+  },
+  "quantities_exact": {
+    "epc_contract_price": "1073023575",
+    "owner_c_paid_to_a": "537082551",
+    "subcontract_base_price": "15972400",
+    "subcontract_supplement_price": "2450880",
+    "subcontract_total_contract_price": "18423280",
+    "subcontract_settlement_price": "18980000",
+    "a_paid_to_d": "11850000",
+    "unpaid_subcontract_principal": "7130000",
+    "d_claimed_pre_filing_interest": "299990.11",
+    "d_claimed_interest_start": "2017-07-16",
+    "d_claimed_ongoing_interest_start": "2018-12-20",
+    "tranche_progress_cap_ratio": "60/100",
+    "tranche_completion_target_ratio": "80/100",
+    "tranche_year2_target_ratio": "95/100",
+    "tranche_warranty_retention_ratio": "5/100",
+    "performance_bond_ratio": "10/100",
+    "archive_retention_ratio": "1/100",
+    "owner_trigger_delay_days": 30
+  },
+  "epistemic_items": {
+    "claims": [
+      {"id": "CLM_D1_PRINCIPAL", "epistemic_layer": "CLAIM", "party": "D", "prop": "unpaid_principal_due_7130000", "amount_cny": "7130000", "version": "v1", "status": "CONTESTED", "source_ref": "SHGNZC1678094235:L35"},
+      {"id": "CLM_D2_INTEREST", "epistemic_layer": "CLAIM", "party": "D", "prop": "interest_from_2017_07_16_and_ongoing", "amount_cny": "299990.11", "version": "v1", "status": "CONTESTED", "source_ref": "SHGNZC1678094235:L35"},
+      {"id": "CLM_D3_LAWYER_FEE", "epistemic_layer": "CLAIM", "party": "D", "prop": "lawyer_fee_60000", "amount_cny": "60000", "version": "v1", "status": "CONTESTED", "source_ref": "SHGNZC1678094235:L35"},
+      {"id": "CLM_D4_PRIOR_WITHDRAWN_LOSS", "epistemic_layer": "CLAIM", "party": "D", "prop": "prior_withdrawn_arb_loss_64095", "amount_cny": "64095", "version": "v1", "status": "CONTESTED", "source_ref": "SHGNZC1678094235:L35"},
+      {"id": "CLM_D5_CUR_FEES", "epistemic_layer": "CLAIM", "party": "D", "prop": "current_arb_and_preservation_fees", "version": "v1", "status": "CONTESTED", "source_ref": "SHGNZC1678094235:L35"},
+      {"id": "CLM_D_INTERP_SUB_ONLY", "epistemic_layer": "CLAIM", "party": "D", "prop": "completion_clause_means_subcontract_only_and_any_C_payment_triggers", "version": "v1", "status": "CONTESTED", "source_ref": "SHGNZC1678094235:L51,L55,L57"},
+      {"id": "DEF_A_BRT_NOT_ACCEPTED", "epistemic_layer": "CLAIM", "party": "A", "prop": "brt_whole_project_not_accepted_and_c_unsettled", "version": "v1", "status": "CONTESTED", "source_ref": "SHGNZC1678094235:L37,L55,L59"},
+      {"id": "DEF_A_OVERPAID_PROGRESS", "epistemic_layer": "CLAIM", "party": "A", "prop": "a_paid_64_32pct_above_50pct_progress_cap", "version": "v1", "status": "CONTESTED", "source_ref": "SHGNZC1678094235:L37"}
+    ],
+    "evidence": [
+      {"id": "EV_EPC_CONTRACT", "epistemic_layer": "EVIDENCE", "supports": "epc_payment_schedule_60_20_20", "polarity": "POS", "version": "v1", "status": "CONFIRMED", "source_ref": "SHGNZC1678094235:L17-L19,L55"},
+      {"id": "EV_SUB_CONTRACT", "epistemic_layer": "EVIDENCE", "supports": "sub_payment_schedule_60_80_95_100_pay_when_paid", "polarity": "POS", "version": "v1", "status": "CONFIRMED", "source_ref": "SHGNZC1678094235:L21,L55"},
+      {"id": "EV_SUB_SETTLEMENT_20181201", "epistemic_layer": "EVIDENCE", "supports": "sub_settlement_18980000_earliest_20181201", "polarity": "POS", "version": "v1", "status": "CONFIRMED", "source_ref": "SHGNZC1678094235:L27,L59"},
+      {"id": "EV_PAYMENTS_A_TO_D", "epistemic_layer": "EVIDENCE", "supports": "a_paid_d_11850000", "polarity": "POS", "version": "v1", "status": "CONFIRMED", "source_ref": "SHGNZC1678094235:L27"},
+      {"id": "EV_PAYMENTS_C_TO_A", "epistemic_layer": "EVIDENCE", "supports": "c_paid_a_537082551_as_of_20181123", "polarity": "POS", "version": "v1", "status": "CONFIRMED", "source_ref": "SHGNZC1678094235:L29"},
+      {"id": "EV_BRT_ACCEPTANCE_MISSING", "epistemic_layer": "EVIDENCE", "supports": "brt_whole_project_final_acceptance", "polarity": "BLANK", "version": "v1", "status": "UNDETERMINED", "source_ref": "SHGNZC1678094235:L55,L61"},
+      {"id": "EV_OWNER_C_20PCT_SETTLEMENT_MISSING", "epistemic_layer": "EVIDENCE", "supports": "owner_c_paid_20pct_brt_settlement", "polarity": "BLANK", "version": "v1", "status": "UNDETERMINED", "source_ref": "SHGNZC1678094235:L59,L61"},
+      {"id": "EV_SUB_COMPLETION_UNPROVEN_ACCEPTANCE", "epistemic_layer": "EVIDENCE", "supports": "subcontract_standalone_acceptance_agreement", "polarity": "BLANK", "version": "v1", "status": "UNDETERMINED", "source_ref": "SHGNZC1678094235:L55"}
+    ],
+    "found_facts": [
+      {"id": "FF_SETTLEMENT_AND_PAID", "epistemic_layer": "FOUND_FACT", "prop": "settlement_18980000_paid_11850000_unpaid_7130000", "version": "v1", "status": "CONFIRMED", "derived_from": ["EV_SUB_SETTLEMENT_20181201", "EV_PAYMENTS_A_TO_D"], "source_ref": "SHGNZC1678094235:L27"},
+      {"id": "FF_INTERP_BRT_WHOLE", "epistemic_layer": "FOUND_FACT", "prop": "clause_refers_to_brt_whole_project_and_matching_tranche_c_payment", "version": "v1", "status": "CONFIRMED", "derived_from": ["EV_EPC_CONTRACT", "EV_SUB_CONTRACT", "CN_CONTRACT_LAW_1999_ART125"], "source_ref": "SHGNZC1678094235:L55-L59"},
+      {"id": "FF_BRT_ACCEPTANCE_NOT_ESTABLISHED", "epistemic_layer": "FOUND_FACT", "prop": "brt_acceptance_not_proven_burden_fails", "version": "v1", "status": "UNDETERMINED", "derived_from": ["EV_BRT_ACCEPTANCE_MISSING", "EV_SUB_SETTLEMENT_20181201"], "source_ref": "SHGNZC1678094235:L55,L59,L61"},
+      {"id": "FF_OWNER_C_SETTLEMENT_PAY_NOT_ESTABLISHED", "epistemic_layer": "FOUND_FACT", "prop": "owner_c_20pct_settlement_payment_not_proven", "version": "v1", "status": "UNDETERMINED", "derived_from": ["EV_OWNER_C_20PCT_SETTLEMENT_MISSING", "EV_PAYMENTS_C_TO_A", "EV_SUB_SETTLEMENT_20181201"], "source_ref": "SHGNZC1678094235:L59,L61"},
+      {"id": "FF_OPEN_FAIRNESS_REVIEW", "epistemic_layer": "FOUND_FACT", "prop": "pay_when_paid_subject_to_case_specific_fairness_and_active_pursuit", "version": "v1", "status": "STATUTORILY_OPEN", "derived_from": ["OPEN_PRINCIPLE_FAIRNESS"], "source_ref": "SHGNZC1678094235:L59,L73"}
+    ]
+  },
+  "relations": [
+    {"rel": "EPC_Contract", "tuple": ["C", "A", "B", "BRT"], "witness": "EV_EPC_CONTRACT"},
+    {"rel": "Subcontract", "tuple": ["A", "D", "SUB_WORK"], "witness": "EV_SUB_CONTRACT"},
+    {"rel": "PayWhenPaid_80pct_Coupling", "tuple": ["C", "A", "D", "BRT", "TRANCHE_80"], "witness": "EV_SUB_CONTRACT"}
+  ],
+  "expected_award": {
+    "principal_7130000_payable_now": false,
+    "tranche_80_condition_met": false,
+    "tranche_95_condition_met": false,
+    "tranche_5_warranty_condition_met": false,
+    "interest_claim_supported": false,
+    "prior_withdrawn_loss_supported": false,
+    "discretionary_fee_award_cny": {
+      "lawyer_fee": "30000",
+      "preservation_fee": "2500",
+      "guarantee_fee": "3800",
+      "arb_fee_split": "50/50",
+      "discretionary_open": true
+    }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "schema_version": "real-case-input-v1",
+  "case_id": "SHGNZC1678093947",
+  "title": "上海仲裁委员会就申请人对被申请人建设工程施工合同纠纷仲裁案（案外人代付、质保期约定不明与双轨LPR连续计息）",
+  "domain": "CN_CONSTRUCTION_CONTRACT",
+  "anonymized": true,
+  "provenance": {
+    "source_repo": "laubeing-droid/legal-cn-core-codices",
+    "source_commit": "abc6c1c50be5445b06214e894ec4a564225f552d",
+    "source_sha256": "40ad758733f29022e637bc1731bd1388b08d46fa5c7ef52861b6e7f48471a258",
+    "source_relative_path": "04_仲裁系统/01_司法部案例库仲裁案例/国内仲裁案例/【SHGNZC1678093947】上海仲裁委员会就申请人对被申请人建设工程施工合同纠纷进行仲裁案_20230707_仲裁案例_司法行政案例 [ima-markdown-32e7-dd97a956].md"
+  },
+  "jurisdiction_plugin": {
+    "jurisdiction": "CN",
+    "forum": "SHAC",
+    "applicable_statutes": [
+      {
+        "norm_id": "CN_CIVIL_CODE_ART509",
+        "title": "中华人民共和国民法典第五百零九条（全面履行原则）",
+        "effective_from": "2021-01-01",
+        "effective_to": "9999-12-31",
+        "version": "v1",
+        "source_ref": "SHGNZC1678093947:L41"
+      },
+      {
+        "norm_id": "SPC_CONST_INTERP_I_ART17",
+        "title": "最高法建工解释（一）第十七条（未约定质保金返还期限满二年＋不影响保修义务）",
+        "effective_from": "2021-01-01",
+        "effective_to": "9999-12-31",
+        "version": "v1",
+        "source_ref": "SHGNZC1678093947:L45,L55-L63"
+      },
+      {
+        "norm_id": "CN_CONST_QUALITY_REG_ART40",
+        "title": "建设工程质量管理条例第四十条（法定最低保修期与缺陷责任期分离）",
+        "effective_from": "2000-01-30",
+        "effective_to": "9999-12-31",
+        "version": "v1",
+        "source_ref": "SHGNZC1678093947:L65-L77"
+      },
+      {
+        "norm_id": "PBOC_LPR_FLOATING_RATE",
+        "title": "全国银行间同业拆借中心同期贷款市场报价利率（LPR）开放连续利率",
+        "effective_from": "2019-08-20",
+        "effective_to": "9999-12-31",
+        "version": "v1",
+        "open_concept": true,
+        "source_ref": "SHGNZC1678093947:L49"
+      }
+    ]
+  },
+  "parties": [
+    {"id": "APPLICANT", "role": "CONTRACTOR_CLAIMANT", "source_ref": "SHGNZC1678093947:L17"},
+    {"id": "RESPONDENT", "role": "EMPLOYER_RESPONDENT_ABSENT", "source_ref": "SHGNZC1678093947:L17,L51"},
+    {"id": "THIRD_PARTY_A", "role": "THIRD_PARTY_PAYER", "source_ref": "SHGNZC1678093947:L21"},
+    {"id": "REP_B", "role": "RESPONDENT_DESIGNATED_PAYEE_REP", "source_ref": "SHGNZC1678093947:L45"}
+  ],
+  "clocks_and_events": [
+    {"event_id": "E01_DEPOSIT_THIRD_PARTY_PAY", "date": "2020-04-03", "kind": "THIRD_PARTY_PAYMENT", "actors": ["APPLICANT", "THIRD_PARTY_A", "REP_B", "RESPONDENT"], "amount_cny": "100000", "version": "v1", "status": "CONFIRMED", "source_ref": "SHGNZC1678093947:L21,L45"},
+    {"event_id": "E02_CONTRACT_AND_START", "date": "2020-04-16", "kind": "CONTRACT_SIGNED_AND_COMMENCED", "actors": ["APPLICANT", "RESPONDENT"], "amount_cny": "300184.21", "version": "v1", "status": "CONFIRMED", "source_ref": "SHGNZC1678093947:L17,L23"},
+    {"event_id": "E03_COMPLETION_ACCEPTED", "date": "2020-05-06", "kind": "COMPLETION_ACCEPTANCE", "actors": ["APPLICANT", "RESPONDENT"], "amount_cny": "381454.53", "version": "v1", "status": "CONFIRMED", "source_ref": "SHGNZC1678093947:L23"},
+    {"event_id": "E04_CONTRACTUAL_PAY_DUE_NEXT_DAY", "date": "2020-05-20", "kind": "CONTRACTUAL_OVERDUE_TRIGGER", "actors": ["RESPONDENT"], "version": "v1", "status": "CONFIRMED", "source_ref": "SHGNZC1678093947:L49"},
+    {"event_id": "E05_WARRANTY_1YR_HANDOVER", "date": "2021-05-08", "kind": "WARRANTY_HANDOVER_SIGNED", "actors": ["APPLICANT", "RESPONDENT"], "version": "v1", "status": "CONFIRMED", "source_ref": "SHGNZC1678093947:L23"},
+    {"event_id": "E06_APPLICANT_DISPOSED_INTEREST_START", "date": "2021-05-24", "kind": "PARTY_DISPOSED_CLOCK_START", "actors": ["APPLICANT"], "version": "v1", "status": "CONFIRMED", "source_ref": "SHGNZC1678093947:L25,L49"},
+    {"event_id": "E07_STATUTORY_DEFECT_PERIOD_END", "date": "2022-05-06", "kind": "STATUTORY_2YR_GAPFILL_EXPIRY", "actors": ["APPLICANT", "RESPONDENT"], "version": "v1", "status": "CONFIRMED", "source_ref": "SHGNZC1678093947:L45"},
+    {"event_id": "E08_DEPOSIT_OVERDUE_START", "date": "2022-05-22", "kind": "DEPOSIT_OVERDUE_TRIGGER", "actors": ["RESPONDENT"], "version": "v1", "status": "CONFIRMED", "source_ref": "SHGNZC1678093947:L49"},
+    {"event_id": "E09_AWARD_EVAL_SNAPSHOT", "date": "2023-07-07", "kind": "AWARD_EVALUATION_DATE", "actors": ["SHAC"], "version": "v1", "status": "CONFIRMED", "source_ref": "SHGNZC1678093947:L5"}
+  ],
+  "procedural_state": {
+    "default_award": true,
+    "respondent_appeared": false,
+    "respondent_defense_channel": "ABSENT",
+    "source_ref": "SHGNZC1678093947:L51"
+  },
+  "quantities_exact": {
+    "initial_contract_price": "300184.21",
+    "initial_settlement_price": "381454.53",
+    "final_reconciled_price": "388691.59",
+    "respondent_paid_principal": "250000",
+    "unpaid_principal": "138691.59",
+    "quality_deposit": "100000",
+    "contract_warranty_years": 1,
+    "contract_defect_period_months": null,
+    "statutory_gapfill_defect_years": 2,
+    "deposit_return_grace_days": 15,
+    "final_payment_working_days": 10,
+    "lpr_open_rate_tube_annual": ["345/10000", "385/10000"]
+  },
+  "epistemic_items": {
+    "claims": [
+      {"id": "CLM_1_UNPAID_PRINCIPAL", "epistemic_layer": "CLAIM", "party": "APPLICANT", "prop": "pay_unpaid_principal_138691_59", "amount_cny": "138691.59", "version": "v1", "status": "CONFIRMED", "source_ref": "SHGNZC1678093947:L25,L41"},
+      {"id": "CLM_2_PRINCIPAL_INTEREST", "epistemic_layer": "CLAIM", "party": "APPLICANT", "prop": "principal_lpr_interest_from_2021_05_24", "start_date": "2021-05-24", "version": "v1", "status": "CONFIRMED", "source_ref": "SHGNZC1678093947:L49"},
+      {"id": "CLM_3_DEPOSIT_REFUND", "epistemic_layer": "CLAIM", "party": "APPLICANT", "prop": "refund_quality_deposit_100000", "amount_cny": "100000", "version": "v1", "status": "CONFIRMED", "source_ref": "SHGNZC1678093947:L25,L45"},
+      {"id": "CLM_4_DEPOSIT_INTEREST_FROM_20210524", "epistemic_layer": "CLAIM", "party": "APPLICANT", "prop": "deposit_lpr_interest_from_2021_05_24", "start_date": "2021-05-24", "version": "v1", "status": "CONTESTED", "source_ref": "SHGNZC1678093947:L25,L49"},
+      {"id": "DEF_RESPONDENT_NONE", "epistemic_layer": "CLAIM", "party": "RESPONDENT", "prop": "no_defense_submitted_default_proceeding", "version": "v1", "status": "ABSENT", "source_ref": "SHGNZC1678093947:L51"}
+    ],
+    "evidence": [
+      {"id": "EV_CONTRACT_20200416", "epistemic_layer": "EVIDENCE", "supports": "contract_clauses_7_2_2_and_7_2_3_and_9_4_blank_XX_months", "polarity": "POS", "version": "v1", "status": "CONFIRMED", "source_ref": "SHGNZC1678093947:L17-L19"},
+      {"id": "EV_RECONCILIATION_SHEET", "epistemic_layer": "EVIDENCE", "supports": "final_price_388691_59_and_paid_250000", "polarity": "POS", "version": "v1", "status": "CONFIRMED", "source_ref": "SHGNZC1678093947:L23,L41"},
+      {"id": "EV_INVOICES_AND_RECEIPTS", "epistemic_layer": "EVIDENCE", "supports": "invoiced_engineering_payment", "polarity": "POS", "version": "v1", "status": "CONFIRMED", "source_ref": "SHGNZC1678093947:L41"},
+      {"id": "EV_BANK_TRANSFER_A_TO_B", "epistemic_layer": "EVIDENCE", "supports": "third_party_A_transferred_100000_to_rep_B_on_20200403", "polarity": "POS", "version": "v1", "status": "CONFIRMED", "source_ref": "SHGNZC1678093947:L21,L45"},
+      {"id": "EV_ACCEPTANCE_20200506", "epistemic_layer": "EVIDENCE", "supports": "completion_accepted_20200506", "polarity": "POS", "version": "v1", "status": "CONFIRMED", "source_ref": "SHGNZC1678093947:L23"},
+      {"id": "EV_WARRANTY_HANDOVER_20210508", "epistemic_layer": "EVIDENCE", "supports": "warranty_1yr_handover_20210508", "polarity": "POS", "version": "v1", "status": "CONFIRMED", "source_ref": "SHGNZC1678093947:L23"},
+      {"id": "EV_ART9_4_DEFECT_MONTHS_BLANK", "epistemic_layer": "EVIDENCE", "supports": "agreed_defect_liability_period_months", "polarity": "BLANK", "version": "v1", "status": "UNDETERMINED", "source_ref": "SHGNZC1678093947:L19,L45"}
+    ],
+    "found_facts": [
+      {"id": "FF_UNPAID_PRINCIPAL", "epistemic_layer": "FOUND_FACT", "prop": "unpaid_principal_138691_59_payable", "version": "v1", "status": "CONFIRMED", "derived_from": ["EV_CONTRACT_20200416", "EV_RECONCILIATION_SHEET", "EV_INVOICES_AND_RECEIPTS", "CN_CIVIL_CODE_ART509"], "source_ref": "SHGNZC1678093947:L41"},
+      {"id": "FF_DEPOSIT_PAID_VIA_THIRD_PARTY", "epistemic_layer": "FOUND_FACT", "prop": "applicant_paid_100000_deposit_via_A_to_B", "version": "v1", "status": "CONFIRMED", "derived_from": ["EV_BANK_TRANSFER_A_TO_B", "EV_CONTRACT_20200416"], "source_ref": "SHGNZC1678093947:L45"},
+      {"id": "FF_DEFECT_PERIOD_GAPFILLED_2YR", "epistemic_layer": "FOUND_FACT", "prop": "defect_liability_period_2yr_expires_2022_05_06_distinct_from_warranty", "version": "v1", "status": "CONFIRMED", "derived_from": ["EV_ART9_4_DEFECT_MONTHS_BLANK", "EV_ACCEPTANCE_20200506", "SPC_CONST_INTERP_I_ART17", "CN_CONST_QUALITY_REG_ART40"], "source_ref": "SHGNZC1678093947:L45"},
+      {"id": "FF_DUAL_CLOCK_INTEREST_STARTS", "epistemic_layer": "FOUND_FACT", "prop": "principal_interest_2021_05_24_party_disposed_and_deposit_interest_2022_05_22", "version": "v1", "status": "CONFIRMED", "derived_from": ["EV_ACCEPTANCE_20200506", "FF_DEFECT_PERIOD_GAPFILLED_2YR", "CLM_2_PRINCIPAL_INTEREST", "PBOC_LPR_FLOATING_RATE"], "source_ref": "SHGNZC1678093947:L49"},
+      {"id": "FF_POST_REFUND_WARRANTY_SURVIVES", "epistemic_layer": "FOUND_FACT", "prop": "statutory_warranty_duty_survives_deposit_refund", "version": "v1", "status": "CONFIRMED", "derived_from": ["SPC_CONST_INTERP_I_ART17", "CN_CONST_QUALITY_REG_ART40"], "source_ref": "SHGNZC1678093947:L63,L93"}
+    ]
+  },
+  "relations": [
+    {"rel": "ConstructionContract", "tuple": ["APPLICANT", "RESPONDENT", "PROJECT"], "witness": "EV_CONTRACT_20200416"},
+    {"rel": "ThirdPartyPaymentAttribution", "tuple": ["APPLICANT", "THIRD_PARTY_A", "REP_B", "RESPONDENT", "DEPOSIT_100000"], "witness": "EV_BANK_TRANSFER_A_TO_B"},
+    {"rel": "SeparatePeriodObligation", "tuple": ["PROJECT", "DEFECT_LIABILITY_2YR", "WARRANTY_STATUTORY_SURVIVES"], "witness": "SPC_CONST_INTERP_I_ART17"}
+  ],
+  "expected_award": {
+    "unpaid_principal_cny": "138691.59",
+    "deposit_refund_cny": "100000",
+    "deposit_paid_via_third_party": true,
+    "defect_period_expiry": "2022-05-06",
+    "principal_interest_start": "2021-05-24",
+    "deposit_interest_start": "2022-05-22",
+    "claimant_deposit_interest_2021_05_24_rejected": true,
+    "statutory_warranty_survives_refund": true,
+    "default_award": true
+  }
+}
