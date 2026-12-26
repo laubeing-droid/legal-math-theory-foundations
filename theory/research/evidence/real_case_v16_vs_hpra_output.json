@@ -1,0 +1,186 @@
+{
+  "cases_evaluated": [
+    "SHGNZC1678094235",
+    "SHGNZC1678093947"
+  ],
+  "both_match_real_tribunal_awards": true,
+  "counterfactual_mutation_tests": {
+    "mut1_case1_add_accept_and_owner_pay": {
+      "status": "PASS",
+      "v16_gate": true,
+      "hpra_gate": true,
+      "hpra_witness": [
+        [
+          "EV_EPC_CONTRACT@SHGNZC1678094235:L17-L19,L55",
+          "EV_MUT_BRT_ACCEPTED@MUTATION_TEST_M1:BRT_ACCEPT",
+          "EV_MUT_OWNER_C_20PCT_PAID@MUTATION_TEST_M1:OWNER_C_PAY",
+          "EV_SUB_CONTRACT@SHGNZC1678094235:L21,L55"
+        ]
+      ]
+    },
+    "mut2_case2_delete_third_party_transfer": {
+      "status": "PASS",
+      "v16_p4": false,
+      "hpra_p4": false,
+      "hpra_p4_witness": []
+    },
+    "mut3_case2_fill_blank_12months": {
+      "status": "PASS",
+      "v16_expiry": "2021-05-06",
+      "hpra_expiry": "2021-05-06",
+      "hpra_deposit_interest_start": "2021-05-22"
+    },
+    "mut4_case2_respondent_appears": {
+      "status": "PASS",
+      "v16_resp_state": "NegOnly",
+      "hpra_resp_state": "NegOnly"
+    }
+  },
+  "timing_per_2_cases_ms": {
+    "v16_reference": 0.1481,
+    "hpra_minimal_revised": 0.6074,
+    "overhead_ratio_hpra_over_v16": 4.1
+  },
+  "code_size_loc": {
+    "v16_evaluator_plus_info4_loc": 132,
+    "hpra_evaluator_loc": 220,
+    "hpra_reusable_algebra_core_loc": 167
+  },
+  "case_1_v16": {
+    "engine": "V16_DISCRETE_REFERENCE",
+    "case_id": "SHGNZC1678094235",
+    "unpaid_principal_cny": "7130000",
+    "c_paid_epc_ratio_pct": 50.053192074554374,
+    "a_paid_sub_ratio_pct": 64.32079412569314,
+    "tranche_80_condition_met": false,
+    "tranche_95_condition_met": false,
+    "tranche_5_warranty_condition_met": false,
+    "principal_7130000_payable_now": false,
+    "interest_claim_supported": false,
+    "prior_withdrawn_loss_supported": false,
+    "branch_adopted": "B_BRT_WHOLE",
+    "branch_rejected_claimant": {
+      "id": "B_SUBCONTRACT_ONLY",
+      "cond_80_met": false
+    },
+    "brt_acceptance_epistemic_state": "Blank",
+    "open_items": [
+      "SHAC_ARB_RULE_ART53",
+      "OPEN_PRINCIPLE_FAIRNESS"
+    ],
+    "provenance_monomials": null,
+    "continuous_margin_or_tube": null
+  },
+  "case_1_hpra": {
+    "engine": "HPRA_MINIMAL_REVISED",
+    "case_id": "SHGNZC1678094235",
+    "unpaid_principal_cny": "7130000",
+    "c_paid_epc_ratio_pct": 50.053192074554374,
+    "a_paid_sub_ratio_pct": 64.32079412569314,
+    "tranche_80_condition_met": false,
+    "tranche_95_condition_met": false,
+    "tranche_5_warranty_condition_met": false,
+    "principal_7130000_payable_now": false,
+    "interest_claim_supported": false,
+    "prior_withdrawn_loss_supported": false,
+    "branch_adopted": "B_BRT_WHOLE",
+    "branch_rejected_claimant": {
+      "id": "B_SUBCONTRACT_ONLY",
+      "cond_80_met": false
+    },
+    "brt_acceptance_epistemic_state": "Blank",
+    "open_items": [
+      "SHAC_ARB_RULE_ART53",
+      "OPEN_PRINCIPLE_FAIRNESS"
+    ],
+    "provenance_monomials": {
+      "balance_7130000": [
+        [
+          "EV_PAYMENTS_A_TO_D@SHGNZC1678094235:L27",
+          "EV_SUB_SETTLEMENT_20181201@SHGNZC1678094235:L27,L59"
+        ]
+      ],
+      "art125_pay_when_paid_coupling": [
+        [
+          "CN_CONTRACT_LAW_1999_ART125@SHGNZC1678094235:L51",
+          "EV_EPC_CONTRACT@SHGNZC1678094235:L17-L19,L55",
+          "EV_SUB_CONTRACT@SHGNZC1678094235:L21,L55"
+        ]
+      ],
+      "tranche80_trigger": []
+    },
+    "continuous_margin_or_tube": {
+      "owner_c_margin_to_80pct_epc_cny": "321336309",
+      "owner_trigger_delay_days": 30
+    }
+  },
+  "case_2_v16": {
+    "engine": "V16_DISCRETE_REFERENCE",
+    "case_id": "SHGNZC1678093947",
+    "unpaid_principal_cny": "138691.59",
+    "deposit_refund_cny": "100000",
+    "deposit_paid_via_third_party": true,
+    "defect_period_expiry": "2022-05-06",
+    "principal_interest_start": "2021-05-24",
+    "deposit_interest_start": "2022-05-22",
+    "claimant_deposit_interest_2021_05_24_rejected": true,
+    "statutory_warranty_survives_refund": true,
+    "respondent_defense_state": "Blank",
+    "default_award": true,
+    "provenance_monomials": null,
+    "continuous_margin_or_tube": null
+  },
+  "case_2_hpra": {
+    "engine": "HPRA_MINIMAL_REVISED",
+    "case_id": "SHGNZC1678093947",
+    "unpaid_principal_cny": "138691.59",
+    "deposit_refund_cny": "100000",
+    "deposit_paid_via_third_party": true,
+    "defect_period_expiry": "2022-05-06",
+    "principal_interest_start": "2021-05-24",
+    "deposit_interest_start": "2022-05-22",
+    "claimant_deposit_interest_2021_05_24_rejected": true,
+    "statutory_warranty_survives_refund": true,
+    "respondent_defense_state": "Absent",
+    "art9_4_clause_state": "Blank",
+    "default_award": true,
+    "provenance_monomials": {
+      "unpaid_principal_138691_59": [
+        [
+          "CN_CIVIL_CODE_ART509@SHGNZC1678093947:L41",
+          "EV_CONTRACT_20200416@SHGNZC1678093947:L17-L19",
+          "EV_INVOICES_AND_RECEIPTS@SHGNZC1678093947:L41",
+          "EV_RECONCILIATION_SHEET@SHGNZC1678093947:L23,L41"
+        ]
+      ],
+      "deposit_paid_P4": [
+        [
+          "EV_BANK_TRANSFER_A_TO_B@SHGNZC1678093947:L21,L45",
+          "EV_CONTRACT_20200416@SHGNZC1678093947:L17-L19"
+        ]
+      ],
+      "defect_period_rule": [
+        [
+          "EV_ACCEPTANCE_20200506@SHGNZC1678093947:L23",
+          "EV_ART9_4_DEFECT_MONTHS_BLANK@SHGNZC1678093947:L19,L45",
+          "SPC_CONST_INTERP_I_ART17@SHGNZC1678093947:L45,L55-L63"
+        ]
+      ],
+      "post_refund_surviving_obligations": "OBL_STATUTORY_WARRANTY_ART40"
+    },
+    "continuous_margin_or_tube": {
+      "margin_to_deposit_due_on_2021_05_24_days": 362,
+      "eval_snapshot_date": "2023-07-07",
+      "principal_overdue_days": 774,
+      "deposit_overdue_days": 411,
+      "principal_lpr_tube_cny": [
+        10146.52,
+        11322.93
+      ],
+      "deposit_lpr_tube_cny": [
+        3884.79,
+        4335.21
+      ]
+    }
+  }
+}

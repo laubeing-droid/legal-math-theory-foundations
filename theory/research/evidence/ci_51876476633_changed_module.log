@@ -1,0 +1,49 @@
+✔ [2/9] Built JurisLean.Experimental.HPRA.RationalHybridFlow (434ms)
+✔ [4/9] Built JurisLean.Experimental.HPRA.PolarizedSemiring (574ms)
+✔ [6/9] Built JurisLean.Experimental.HPRA.KRelationCoupling (357ms)
+ℹ [8/9] Built JurisLean.Experimental.HPRA.All (146ms)
+info: JurisLean/Experimental/HPRA/All.lean:15:0: 'JurisLean.Experimental.HPRA.poly_add_comm' depends on axioms: [propext]
+info: JurisLean/Experimental/HPRA/All.lean:16:0: 'JurisLean.Experimental.HPRA.poly_add_assoc' depends on axioms: [propext]
+info: JurisLean/Experimental/HPRA/All.lean:17:0: 'JurisLean.Experimental.HPRA.poly_add_idem' depends on axioms: [propext]
+info: JurisLean/Experimental/HPRA/All.lean:18:0: 'JurisLean.Experimental.HPRA.poly_add_zero' depends on axioms: [propext, Quot.sound]
+info: JurisLean/Experimental/HPRA/All.lean:19:0: 'JurisLean.Experimental.HPRA.poly_zero_add' depends on axioms: [propext, Quot.sound]
+info: JurisLean/Experimental/HPRA/All.lean:20:0: 'JurisLean.Experimental.HPRA.poly_zero_mul' depends on axioms: [propext, Quot.sound]
+info: JurisLean/Experimental/HPRA/All.lean:21:0: 'JurisLean.Experimental.HPRA.poly_mul_zero' depends on axioms: [propext, Quot.sound]
+info: JurisLean/Experimental/HPRA/All.lean:22:0: 'JurisLean.Experimental.HPRA.poly_one_mul' depends on axioms: [propext, Quot.sound]
+info: JurisLean/Experimental/HPRA/All.lean:23:0: 'JurisLean.Experimental.HPRA.poly_mul_one' depends on axioms: [propext, Quot.sound]
+info: JurisLean/Experimental/HPRA/All.lean:24:0: 'JurisLean.Experimental.HPRA.poly_mul_comm' depends on axioms: [propext, Quot.sound]
+info: JurisLean/Experimental/HPRA/All.lean:25:0: 'JurisLean.Experimental.HPRA.poly_mul_assoc' depends on axioms: [propext, Quot.sound]
+info: JurisLean/Experimental/HPRA/All.lean:26:0: 'JurisLean.Experimental.HPRA.poly_left_distrib' depends on axioms: [propext, Quot.sound]
+info: JurisLean/Experimental/HPRA/All.lean:27:0: 'JurisLean.Experimental.HPRA.poly_right_distrib' depends on axioms: [propext, Quot.sound]
+info: JurisLean/Experimental/HPRA/All.lean:28:0: 'JurisLean.Experimental.HPRA.poly_no_cancellation' depends on axioms: [propext]
+info: JurisLean/Experimental/HPRA/All.lean:29:0: 'JurisLean.Experimental.HPRA.poly_mul_nonempty' depends on axioms: [propext]
+info: JurisLean/Experimental/HPRA/All.lean:30:0: 'JurisLean.Experimental.HPRA.evalBool_add' depends on axioms: [propext]
+info: JurisLean/Experimental/HPRA/All.lean:31:0: 'JurisLean.Experimental.HPRA.evalBool_mul' depends on axioms: [propext]
+info: JurisLean/Experimental/HPRA/All.lean:32:0: 'JurisLean.Experimental.HPRA.oldJoinPos_violates_zero_absorption' depends on axioms: [propext]
+info: JurisLean/Experimental/HPRA/All.lean:33:0: 'JurisLean.Experimental.HPRA.ev_unionK_blank_left' depends on axioms: [propext, Quot.sound]
+info: JurisLean/Experimental/HPRA/All.lean:34:0: 'JurisLean.Experimental.HPRA.ev_unionK_comm' depends on axioms: [propext]
+info: JurisLean/Experimental/HPRA/All.lean:35:0: 'JurisLean.Experimental.HPRA.toInfo4_unionK' depends on axioms: [propext]
+info: JurisLean/Experimental/HPRA/All.lean:36:0: 'JurisLean.Experimental.HPRA.six_epistemic_states_distinct' does not depend on any axioms
+info: JurisLean/Experimental/HPRA/All.lean:37:0: 'JurisLean.Experimental.HPRA.filterOut_multi_basis_survival' does not depend on any axioms
+info: JurisLean/Experimental/HPRA/All.lean:40:0: 'JurisLean.Experimental.HPRA.lookup_append' depends on axioms: [propext, Quot.sound]
+info: JurisLean/Experimental/HPRA/All.lean:41:0: 'JurisLean.Experimental.HPRA.sparseJoin_eq_totalJoin' depends on axioms: [propext, Quot.sound]
+info: JurisLean/Experimental/HPRA/All.lean:42:0: 'JurisLean.Experimental.HPRA.evalBool_sparseJoin' depends on axioms: [propext, Quot.sound]
+info: JurisLean/Experimental/HPRA/All.lean:43:0: 'JurisLean.Experimental.HPRA.p3_64combo_exact_match' does not depend on any axioms
+info: JurisLean/Experimental/HPRA/All.lean:44:0: 'JurisLean.Experimental.HPRA.p3_indep_agg_false_positive_witness' does not depend on any axioms
+info: JurisLean/Experimental/HPRA/All.lean:45:0: 'JurisLean.Experimental.HPRA.same_site_3way_coupling_distinguished' does not depend on any axioms
+info: JurisLean/Experimental/HPRA/All.lean:46:0: 'JurisLean.Experimental.HPRA.case1_pay_when_paid_zero_absorption_and_trigger' does not depend on any axioms
+info: JurisLean/Experimental/HPRA/All.lean:47:0: 'JurisLean.Experimental.HPRA.case2_third_party_deposit_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: JurisLean/Experimental/HPRA/All.lean:48:0: 'JurisLean.Experimental.HPRA.stratified_defeat_matches_v16' does not depend on any axioms
+info: JurisLean/Experimental/HPRA/All.lean:51:0: 'JurisLean.Experimental.HPRA.ratAdd_le_add_left' depends on axioms: [propext]
+info: JurisLean/Experimental/HPRA/All.lean:52:0: 'JurisLean.Experimental.HPRA.ratMul_le_mul_right' depends on axioms: [propext, Quot.sound]
+info: JurisLean/Experimental/HPRA/All.lean:53:0: 'JurisLean.Experimental.HPRA.ratMul_le_mul_left' depends on axioms: [propext, Quot.sound]
+info: JurisLean/Experimental/HPRA/All.lean:54:0: 'JurisLean.Experimental.HPRA.rectFlow_tube_valid' depends on axioms: [propext, Quot.sound]
+info: JurisLean/Experimental/HPRA/All.lean:55:0: 'JurisLean.Experimental.HPRA.rectFlow_monotone_in_time' depends on axioms: [propext, Quot.sound]
+info: JurisLean/Experimental/HPRA/All.lean:56:0: 'JurisLean.Experimental.HPRA.rat_linear_semigroup' depends on axioms: [propext]
+info: JurisLean/Experimental/HPRA/All.lean:57:0: 'JurisLean.Experimental.HPRA.deadline_continuous_guard_and_od08_alarm' does not depend on any axioms
+info: JurisLean/Experimental/HPRA/All.lean:58:0: 'JurisLean.Experimental.HPRA.case2_dual_clock_and_defect_gapfill' depends on axioms: [propext, Quot.sound]
+info: JurisLean/Experimental/HPRA/All.lean:59:0: 'JurisLean.Experimental.HPRA.lpr_4x_cap_tube_monotonicity' depends on axioms: [propext, Quot.sound]
+info: JurisLean/Experimental/HPRA/All.lean:60:0: 'JurisLean.Experimental.HPRA.od07_cent_conservation_100_over_3' does not depend on any axioms
+Build completed successfully (9 jobs).

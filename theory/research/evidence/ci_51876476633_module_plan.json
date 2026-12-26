@@ -1,0 +1,10 @@
+{
+  "include": [
+    {
+      "module": "JurisLean.Experimental.HPRA.All",
+      "target": "JurisLean.Experimental.HPRA.All"
+    }
+  ],
+  "removed_modules": [],
+  "scope": "CURRENT_AND_REVERSE_DEPENDENTS_NOT_PROOF_ACCEPTANCE"
+}

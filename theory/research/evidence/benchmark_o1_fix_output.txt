@@ -1,0 +1,31 @@
+=== M0: Preserved Counterexample to Old O1 & Verification of Revised Separated Algebra ===
+  [PRESERVED COUNTEREXAMPLE] old_O1((0,0), (0,{e_neg})) = (0, e_neg) != (0, 0); sparse_result = (0, 0) -> MISMATCH!
+  [REVISED ALGEBRA OK] ProvPoly semiring + sparse==total join verified; distinct states=['Absent', 'Blank', 'PosOnly', 'NegOnly', 'Contested', 'Defeated']
+
+=== M1: Multi-Party Common Witness (P3), Pool-100 & Same-Site 3-Way Coupling ===
+  P3 64-combo: indep_agg_FP=12, H-PRA_PosKRelation_join_FP=0 (exact match with V16 P3)
+  Same-site 3-way test: PR#75 point-only W(W1)=1.5000 == W(W2)=1.5000 (BLIND!)
+  H-PRA PosKRelation: W1_feasible=False {'Pool_A': Fraction(120, 1)} != W2_feasible=True {'Pool_12': Fraction(80, 1), 'Pool_23': Fraction(80, 1), 'Pool_31': Fraction(80, 1)} (100% DISTINGUISHED)
+
+=== M2: Hybrid Deadline Expiry (V16-03), OD-08 Alarm Lead & V16-04 Seizure Renewal ===
+  t= 7.0 (aid=1): margin= 9.0d, alarm=False, auto_withdraw=False
+  t= 9.0 (aid=0): margin= 7.0d, alarm=False, auto_withdraw=False
+  t=13.0 (aid=0): margin= 3.0d, alarm=True, auto_withdraw=False
+  t=16.0 (aid=0): margin= 0.0d, alarm=True, auto_withdraw=False
+  t=16.5 (aid=0): margin= 0.0d, alarm=False, auto_withdraw=True
+  t=17.0 (aid=0): margin= 0.0d, alarm=False, auto_withdraw=True
+  V16-04 t=20/exp=15: no_renew=(True, False), renewed=(True, True) (exact separation preserved)
+
+=== M3: Continuous Interest Flow (4xLPR Cap + Open LPR Tube) & Exact Rational Catch-Up ===
+  t=180d: contract_int=8876.71, lawful_4xLPR_tube=[5917.81, 6904.11], excess_tube=[1972.60, 2958.90]
+  Art.93(3) exact rational additivity: a_seq == a_one = ['0', '42', '78'] (0 drift); OD-07 100/3 cent_floor=[3333, 3333, 3333], residual_cents=1 (conserved)
+
+=== M4: Competing Branches (A7), P1/P2 StayBasis Provenance Filter & Stratified Defeat ===
+  StayBasis via EvChannel: W1=pi_retrial -> lift(retrial)=0; W2=pi_bankruptcy + pi_retrial -> lift(retrial)=pi_bankruptcy -> lift(bankr)=0
+  Stratified defeat: exc_proven->vFalse, exc_refuted->vTrue, exc_blank->unknown; soft_1=10.0003
+
+=== M5: Cross-Jurisdiction Routing (lex fori), Bilingual Conflict & OD-04 Temporal Pickup ===
+  OD-04 CN Company Law: t=2023-05-01 -> strict_insolvency_only; t=2025-03-01 -> unable_to_pay_due_debt
+  CR-04 HK bilingual conflict retained (2 branches): [('ZH', 'narrow_scope', 'HK_PROP_ORD_ZH_ZH'), ('EN', 'broad_scope', 'HK_PROP_ORD_EN_EN')]
+
+ALL O1-FIX + 5 MECHANISM BENCHMARKS PASSED in 5.67 ms (local finite simulation).
