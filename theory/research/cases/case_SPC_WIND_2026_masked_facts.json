@@ -1,0 +1,96 @@
+{
+  "schema_version": "real-case-blind-holdout-v1",
+  "case_id": "SPC_WIND_2026_OFFICIAL_514631",
+  "title": "江苏某建设集团有限公司诉贵阳某勘测设计研究院有限公司风电机组建设工程合同纠纷案",
+  "domain": "CN_CROSS_BORDER_CONSTRUCTION_EPC_SUBCONTRACT",
+  "blind_protocol": {
+    "source_repo": "laubeing-droid/legal-cn-core-codices",
+    "source_commit": "abc6c1c50be5445b06214e894ec4a564225f552d",
+    "source_sha256": "99a1f3525c2ffba8443891a7512bde8dca5a8861563a0571476723469d8f721f",
+    "visible_lines_used": "L1-L18",
+    "masked_lines_unseen_during_extraction": "L19-L26 (## 裁判结果 & ## 典型意义)",
+    "masked_verified": true
+  },
+  "jurisdiction_plugin": {
+    "forum": "CN_GUIYANG_INTERMEDIATE_COURT",
+    "performance_location": "VIETNAM_DAKNONG_AND_GIALAI",
+    "applicable_statutes_and_rules": [
+      {
+        "norm_id": "CN_CIVIL_CODE_COMPLETED_WORK_PAY",
+        "title": "建设工程已完合格工程量应付工程款规则（民法典合同编）",
+        "version": "v1",
+        "open_concept": false,
+        "source_ref": "SPC_WIND_2026:L17"
+      },
+      {
+        "norm_id": "CN_CIVIL_CODE_FORCE_MAJEURE_AND_FAULT",
+        "title": "不可抗力免责与发包人原因停窝工责任分担规则（民法典§590/§803）",
+        "version": "v1",
+        "open_concept": true,
+        "source_ref": "SPC_WIND_2026:L17"
+      },
+      {
+        "norm_id": "INTL_COMMERCIAL_RULES_RISK_ALLOCATION",
+        "title": "跨境工程国际商事规则与项目风险合理分配（含保底工程量与解除后可得利润开放判断）",
+        "version": "v1",
+        "open_concept": true,
+        "source_ref": "SPC_WIND_2026:L4,L17"
+      }
+    ]
+  },
+  "parties": [
+    {"id": "JS_CONST", "role": "CONTRACTOR_PLAINTIFF", "source_ref": "SPC_WIND_2026:L17"},
+    {"id": "GY_INSTITUTE", "role": "EMPLOYER_DEFENDANT", "source_ref": "SPC_WIND_2026:L17"},
+    {"id": "VN_OWNER", "role": "UPSTREAM_FOREIGN_OWNER_NON_PARTY", "source_ref": "SPC_WIND_2026:L17"}
+  ],
+  "clocks_and_events": [
+    {"event_id": "EV_CONTRACT_FORMED", "date": "2021-01", "granularity": "MONTH", "kind": "CONTRACT_FORMED_MULTI_INSTRUMENT", "actors": ["GY_INSTITUTE", "JS_CONST"], "version": "v1", "status": "CONFIRMED", "source_ref": "SPC_WIND_2026:L17"},
+    {"event_id": "EV_REPEATED_STOPPAGES", "date": null, "granularity": "UNKNOWN", "kind": "PERFORMANCE_STOPPAGE_IDLING", "actors": ["VN_OWNER", "GY_INSTITUTE", "JS_CONST"], "version": "v1", "status": "CONFIRMED_EVENT_DATE_UNKNOWN", "source_ref": "SPC_WIND_2026:L17"},
+    {"event_id": "EV_PARTIAL_COMPLETION", "date": null, "granularity": "UNKNOWN", "kind": "PARTIAL_INSTALLATION_COMPLETED", "actors": ["JS_CONST"], "version": "v1", "status": "CONFIRMED_VOLUME_DATE_UNKNOWN", "source_ref": "SPC_WIND_2026:L17"},
+    {"event_id": "EV_UNILATERAL_TERMINATION_NOTICE", "date": null, "granularity": "UNKNOWN", "kind": "UNILATERAL_TERMINATION_NOTICE", "actors": ["GY_INSTITUTE", "JS_CONST"], "version": "v1", "status": "CONTESTED_GROUNDS_DATE_UNKNOWN", "source_ref": "SPC_WIND_2026:L17"},
+    {"event_id": "EV_LAWSUIT_FILED", "date": "2022-11", "granularity": "MONTH", "kind": "PROCEDURAL_FILED", "actors": ["JS_CONST"], "version": "v1", "status": "CONFIRMED", "source_ref": "SPC_WIND_2026:L17"}
+  ],
+  "procedural_state": {
+    "court": "贵阳市中级人民法院",
+    "filed_month": "2022-11",
+    "defendant_defense_in_facts_summary": "ASSERTED_UNILATERAL_TERMINATION_GROUNDS_ONLY",
+    "full_pleadings_present_in_masked_text": false,
+    "source_ref": "SPC_WIND_2026:L17"
+  },
+  "quantities_exact": {
+    "daknong_contracted_units": 28,
+    "daknong_completed_units": 8,
+    "daknong_guaranteed_minimum": null,
+    "gialai_contracted_units": 12,
+    "gialai_completed_units": 6,
+    "gialai_guaranteed_minimum": true,
+    "unit_price_cny": null,
+    "idling_loss_claimed_cny": null,
+    "expected_profit_per_unit_cny": null,
+    "employer_fault_share_open_interval": ["0", "1"]
+  },
+  "epistemic_items": {
+    "claims": [
+      {"id": "CLM_1_PAYABLE_WORK", "epistemic_layer": "CLAIM", "party": "JS_CONST", "prop": "payable_completed_construction_price", "version": "v1", "status": "CONTESTED", "source_ref": "SPC_WIND_2026:L17"},
+      {"id": "CLM_2_IDLING_LOSS", "epistemic_layer": "CLAIM", "party": "JS_CONST", "prop": "stoppage_and_idling_loss_compensation", "version": "v1", "status": "CONTESTED", "source_ref": "SPC_WIND_2026:L17"},
+      {"id": "CLM_3_EXPECTED_PROFIT", "epistemic_layer": "CLAIM", "party": "JS_CONST", "prop": "expected_profit_on_uncompleted_volume", "version": "v1", "status": "CONTESTED", "source_ref": "SPC_WIND_2026:L17"},
+      {"id": "DEF_GY_TERMINATION_GROUNDS", "epistemic_layer": "CLAIM", "party": "GY_INSTITUTE", "prop": "termination_justified_by_vn_owner_idling_and_contractor_delay", "version": "v1", "status": "CONTESTED", "source_ref": "SPC_WIND_2026:L17"}
+    ],
+    "evidence": [
+      {"id": "EV_INQUIRY_FRAMEWORK_MINUTES", "epistemic_layer": "EVIDENCE", "supports": "contract_scope_daknong28_gialai12_guaranteed", "polarity": "POS", "version": "v1", "status": "CONFIRMED", "source_ref": "SPC_WIND_2026:L17"},
+      {"id": "EV_COMPLETED_8_AND_6_UNITS", "epistemic_layer": "EVIDENCE", "supports": "completed_units_daknong8_gialai6", "polarity": "POS", "version": "v1", "status": "CONFIRMED", "source_ref": "SPC_WIND_2026:L17"},
+      {"id": "EV_FORCE_MAJEURE_POLICY_STOPPAGE", "epistemic_layer": "EVIDENCE", "supports": "stoppage_caused_by_force_majeure_policy", "polarity": "POS", "version": "v1", "status": "CONFIRMED", "source_ref": "SPC_WIND_2026:L17"},
+      {"id": "EV_EMPLOYER_REASON_STOPPAGE", "epistemic_layer": "EVIDENCE", "supports": "stoppage_caused_by_employer_reason", "polarity": "POS", "version": "v1", "status": "CONFIRMED", "source_ref": "SPC_WIND_2026:L17"},
+      {"id": "EV_CONTRACTOR_DELAY_ASSERTED", "epistemic_layer": "EVIDENCE", "supports": "contractor_culpable_delay", "polarity": "CONTESTED", "version": "v1", "status": "CONTESTED", "source_ref": "SPC_WIND_2026:L17"},
+      {"id": "EV_UNIT_PRICE_AND_LOSS_QUANTUM", "epistemic_layer": "EVIDENCE", "supports": "exact_cny_quantum_contract_and_loss", "polarity": "BLANK", "version": "v1", "status": "UNDETERMINED", "source_ref": "SPC_WIND_2026:L17"},
+      {"id": "EV_CONTRACT_RISK_CLAUSE_TEXT", "epistemic_layer": "EVIDENCE", "supports": "express_contract_risk_allocation_and_termination_clause", "polarity": "ABSENT", "version": "v1", "status": "ABSENT", "source_ref": "SPC_WIND_2026:L17"}
+    ],
+    "found_facts": []
+  },
+  "relations": [
+    {"rel": "CrossBorderInstallContract", "tuple": ["GY_INSTITUTE", "JS_CONST", "DAKNONG_28", "GIALAI_12_GUARANTEED"], "witness": "EV_INQUIRY_FRAMEWORK_MINUTES"},
+    {"rel": "CompletedInstallation", "tuple": ["JS_CONST", "DAKNONG_8", "GIALAI_6"], "witness": "EV_COMPLETED_8_AND_6_UNITS"},
+    {"rel": "ConcurrentStoppageCauses", "tuple": ["PROJECT", "FORCE_MAJEURE_POLICY", "EMPLOYER_REASON"], "witness": "EV_FORCE_MAJEURE_POLICY_STOPPAGE*EV_EMPLOYER_REASON_STOPPAGE"},
+    {"rel": "UpstreamOwnerCoupling", "tuple": ["VN_OWNER", "GY_INSTITUTE", "JS_CONST"], "witness": "EV_UNILATERAL_TERMINATION_NOTICE"}
+  ]
+}

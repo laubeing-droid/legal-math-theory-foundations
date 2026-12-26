@@ -1,0 +1,93 @@
+{
+  "protocol": "BLIND_HOLDOUT_MASKED_L19_L26",
+  "timing_ms": {
+    "v16": 0.0188,
+    "hpra": 0.7977
+  },
+  "v16_blind_result": {
+    "engine": "V16_DISCRETE_REFERENCE",
+    "case_id": "SPC_WIND_2026_OFFICIAL_514631",
+    "completion_ratios_exact": {
+      "daknong": "8/28",
+      "gialai_guaranteed": "6/12",
+      "total": "14/40",
+      "uncompleted_units": {
+        "daknong": 20,
+        "gialai_guaranteed": 6,
+        "total": 26
+      }
+    },
+    "epistemic_states": {
+      "express_risk_clause": "Blank",
+      "exact_cny_quantum": "Blank",
+      "contractor_delay": "Contested"
+    },
+    "blind_predictions": {
+      "claim1_completed_work_entitlement": true,
+      "claim1_exact_cny_computable": false,
+      "claim2_idling_loss_status": "OPEN_CONCURRENT_CAUSATION_BRANCHES",
+      "claim3_expected_profit_status": "UNDETERMINED_OPEN_RISK_AND_CONTESTED_TERMINATION"
+    },
+    "branches_preserved": [
+      "B1_FORCE_MAJEURE_AND_INTL_RISK_NO_PROFIT_RECOVERY",
+      "B2_EMPLOYER_FAULT_PARTIAL_IDLING_LOSS_AND_GUARANTEED_MIN_COMPENSATION",
+      "B3_CONTRACTOR_DELAY_OFFSET_IF_PROVEN"
+    ],
+    "provenance_monomials": null,
+    "open_continuous_allocation_interval": null
+  },
+  "hpra_blind_result": {
+    "engine": "HPRA_MINIMAL_REVISED",
+    "case_id": "SPC_WIND_2026_OFFICIAL_514631",
+    "completion_ratios_exact": {
+      "daknong": "2/7",
+      "gialai_guaranteed": "1/2",
+      "total": "7/20",
+      "uncompleted_units": {
+        "daknong": 20,
+        "gialai_guaranteed": 6,
+        "total": 26
+      }
+    },
+    "epistemic_states": {
+      "express_risk_clause": "Absent",
+      "exact_cny_quantum": "Blank",
+      "contractor_delay": "Contested"
+    },
+    "blind_predictions": {
+      "claim1_completed_work_entitlement": true,
+      "claim1_exact_cny_computable": false,
+      "claim2_idling_loss_status": "OPEN_CONCURRENT_CAUSATION_BRANCHES",
+      "claim3_expected_profit_status": "UNDETERMINED_OPEN_RISK_AND_CONTESTED_TERMINATION"
+    },
+    "branches_preserved": [
+      "B1_FORCE_MAJEURE_AND_INTL_RISK_NO_PROFIT_RECOVERY",
+      "B2_EMPLOYER_FAULT_PARTIAL_IDLING_LOSS_AND_GUARANTEED_MIN_COMPENSATION",
+      "B3_CONTRACTOR_DELAY_OFFSET_IF_PROVEN"
+    ],
+    "provenance_monomials": {
+      "claim1_completed_work_entitlement": [
+        [
+          "CN_CIVIL_CODE_COMPLETED_WORK_PAY@SPC_WIND_2026:L17",
+          "EV_COMPLETED_8_AND_6_UNITS@SPC_WIND_2026:L17",
+          "EV_INQUIRY_FRAMEWORK_MINUTES@SPC_WIND_2026:L17"
+        ]
+      ],
+      "claim2_concurrent_stoppage_causes": [
+        [
+          "EV_EMPLOYER_REASON_STOPPAGE@SPC_WIND_2026:L17",
+          "EV_FORCE_MAJEURE_POLICY_STOPPAGE@SPC_WIND_2026:L17"
+        ]
+      ],
+      "claim3_express_clause_witness": []
+    },
+    "open_continuous_allocation_interval": {
+      "employer_idling_share_interval": [
+        "0",
+        "1"
+      ],
+      "gialai_guaranteed_uncompleted_ratio": "1/2",
+      "daknong_uncompleted_ratio": "5/7"
+    }
+  }
+}
